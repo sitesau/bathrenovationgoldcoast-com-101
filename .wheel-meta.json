@@ -1,0 +1,19 @@
+{
+  "wheel_id": 168,
+  "structure": "umbrella",
+  "slug": "bathrenovationgoldcoast-com-101",
+  "project": "bathroom-renovations-gold-coast-comparison-ba086f7bfa2fbd13a",
+  "parent_t1_ref": "bathrenovationgoldcoast-com-150",
+  "node_role": "feeder",
+  "money_target": "bathrenovationgoldcoast.com.au",
+  "primary_kw": "bathroom renovations gold coast comparison",
+  "intended_url": "https://bathroom-renovations-gold-coast-comparison-ba086f7bfa2fbd13a.surge.sh/",
+  "writeback_nonce": "e8483b9cc76ee0b9",
+  "links": [
+    {
+      "target_url": "http://bathroom-renovations-gold-coast-d7a98d163d4b5a0dc3c2db69787db4e.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "bathroom renovations gold coast",
+      "rel": "follow"
+    }
+  ]
+}
