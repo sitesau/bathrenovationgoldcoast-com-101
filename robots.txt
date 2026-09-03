@@ -12,4 +12,4 @@ Disallow: /
 User-agent: DotBot
 Disallow: /
 
-Sitemap: https://bathroom-renovations-gold-coast-comparison-ba086f7bfa2fbd13a.surge.sh/sitemap.xml
+Sitemap: http://bathroom-renovations-gold-coast-comparison-ba086f7bfa2fbd13a.s3-website-ap-southeast-2.amazonaws.com/sitemap.xml
